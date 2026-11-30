@@ -6,12 +6,12 @@ public class iv_9C {
 //	Resultado: [5, 4, 3, 2, 1]
 	public static void main(String[] args) {
 		int invierte[] = { 1, 2, 3, 4, 5 };
-		int suma=0;
+		int posi=0;
 		
 		for(int i=0;i<invierte.length/2;i++) {
-			suma=invierte[i];
+			posi=invierte[i];
 			invierte[i]=invierte[invierte.length-1-i];
-			invierte[invierte.length-1-i]=suma;
+			invierte[invierte.length-1-i]=posi;
 			
 		}
 		for(int i=0;i<invierte.length;i++) {

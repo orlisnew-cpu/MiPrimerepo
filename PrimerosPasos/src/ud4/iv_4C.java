@@ -12,7 +12,7 @@ public class iv_4C {
 		Scanner sc = new Scanner(System.in);
 
 		int aux1 = 0, aux2 = 0, p = 0, u = 0;
-		int posi[] = new int[8];
+		int posi[] = new int[5];
 		for (int i = 0; i < posi.length; i++) {
 
 			System.out.println("Valor :");
@@ -22,12 +22,12 @@ public class iv_4C {
 		aux1 = sc.nextInt();
 		System.out.println("Segunda posicion : ");
 		aux2 = sc.nextInt();
-
-		p = posi[aux1];
-		u = posi[aux2];
-		posi[aux1] = u;
-		posi[aux2] = p;
-
+		
+		p=posi[aux1];
+		
+		
+		posi[aux1] = posi[aux2];
+		posi[aux2]=p;
 		for (int i = 0; i < posi.length; i++) {
 			
 			System.out.println(posi[i]);

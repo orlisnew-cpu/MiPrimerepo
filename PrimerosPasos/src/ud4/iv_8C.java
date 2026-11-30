@@ -18,6 +18,7 @@ public class iv_8C {
 		
 		for(int i=posi;i<elimina.length-1;i++) {
 			elimina[i]=elimina[i+1];
+
 		}
 		elimina[elimina.length-1]=0;
 		for(int i =0;i<elimina.length;i++) {
